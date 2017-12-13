@@ -17,13 +17,14 @@ There are four core levels providing core skills which almost everyone should kn
 * Shell use (shells, tab completion, paths, programs, environment, etc)
 * Shell scripting
 * Version control
+* ssh, remote access
 Electives:
 * Jupyter notebooks
 * 
 SW dev track:
 * Modular code development
 * SW testing
-* 
+* Python, R, Matlab, etc.
 Other options include Python, R, data analysis, etc.
 
 
@@ -35,6 +36,6 @@ This is basically Science-IT summer kickstart
 * Deep learning software frameworks, 
 
 # Class D (advanced HPC use and development, assorted specialized courses)
-All electives.  Typical Science-IT monthly talks
+Consists of only electives.
 * GPU computing
 * parallel programming
