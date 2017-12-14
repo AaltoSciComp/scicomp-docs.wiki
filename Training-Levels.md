@@ -12,31 +12,36 @@ There are four core levels providing core skills which almost everyone should kn
   * Remote access, remote data access
   * How to get support, where, etc.
 
-# Class B (using Linux somewhat well, ~1 day)
+# Class B (using Linux somewhat well, ~1/2 day)
 * Files, dirs, permissions, filesystems, 
 * Shell use (shells, tab completion, paths, programs, environment, etc)
-* Shell scripting
-* Makefiles
-* Version control
-* ssh, remote access
+* Shell scripting (simple automation, perhaps bare minimium to understall Makefiles: e.g. pipes, `;`, tests, ...)
+* Makefiles (emphasis on simple automation and reproducibility, not compiling)
+* Version control (simple git use: checking in, primarily using via gitlab or github and GUIs)
+* ssh, ssh keys, remote access
+* Text editors and IDEs (short basics, but some hints to make it comfortable).
 
-Electives:
-* Jupyter notebooks
-* 
-SW dev track:
+SW dev track (up until this point, ):
 * Modular code development
 * SW testing
 * Python, R, Matlab, etc.
+* More git - typical git courses.
+* Profiling
+* Debugging
+
+Electives:
+* Jupyter notebooks
 
 Other tracks here: Python track, R track, Matlab track, etc.
 
 
 # Class C (using HPC for research, ~1 day)
-This is basically Science-IT summer kickstart
+This is basically Science-IT summer kickstart.  It will usually be done along with the SW dev track, and SW dev track can be considered somewhat of a prerequisite)
 * Slurm
 * Modules and software
 * Storage
 * Parallel computing
+* Advanced shell scripting (not too advanced, ensure everyone has the basics needed for slurm scripts etc.)
 
 Electives:
 
