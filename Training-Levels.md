@@ -3,7 +3,7 @@ This page lists a structured training program for computational scientists.  The
 * Make it clear what courses are at what level, and what levels are useful for each person.  There should be less of "I might go to this, but it's too advanced and irrevevant for me"
 * Provide more tangible benefits for education (e.g. group leader sees value in reaching a level)
 
-There are four core levels providing core skills which almost everyone should know (A-D, come up with better names).  Then, there are "electives" which are at each level, which each person can need.
+There are four core levels providing core skills which almost everyone should know (A-D, come up with better names).  Then, there are "electives" which are at each level, which each person can need.  Each level provides core requirements, and electives (short things, good things to know) and tracks (longer courses in a topic).
 
 # Class A (basic local resources, 1 hour only)
 * Example from Aalto:
@@ -16,8 +16,10 @@ There are four core levels providing core skills which almost everyone should kn
 * Files, dirs, permissions, filesystems, 
 * Shell use (shells, tab completion, paths, programs, environment, etc)
 * Shell scripting
+* Makefiles
 * Version control
 * ssh, remote access
+
 Electives:
 * Jupyter notebooks
 * 
@@ -25,7 +27,8 @@ SW dev track:
 * Modular code development
 * SW testing
 * Python, R, Matlab, etc.
-Other options include Python, R, data analysis, etc.
+
+Other tracks here: Python track, R track, Matlab track, etc.
 
 
 # Class C (using HPC for research, ~1 day)
@@ -33,7 +36,11 @@ This is basically Science-IT summer kickstart
 * Slurm
 * Modules and software
 * Storage
-* Deep learning software frameworks, 
+* Parallel computing
+
+Electives:
+
+* Deep learning software frameworks, special frameworks
 
 # Class D (advanced HPC use and development, assorted specialized courses)
 Consists of only electives.
