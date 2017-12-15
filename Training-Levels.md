@@ -5,9 +5,11 @@ This page lists a structured training program for computational scientists.  The
 
 There are four core levels providing core skills which almost everyone should know (A-D, come up with better names).  Then, there are "electives" which are at each level, which each person can need.  Each level provides core requirements, and electives (short things, good things to know) and tracks (longer courses in a topic).
 
-Most lessons come from existing material.
+Most lessons come from existing material from other parties.  We don't try to recreate everything ourselves.
 
-# Class A (basic local resources, 1 hour only)
+# The levels
+
+## Class A (basic local resources, 1 hour only)
 * Example topics which Aalto would include:
   * Aalto managed computer basics.  Installing own packages
   * Data storage locations and policies.  Basic data management.
@@ -15,16 +17,19 @@ Most lessons come from existing material.
   * How to get support, where, etc.
 * OS-specific 1 hour lesson, "how to set up your computer to do the basic work on Windows/Mac (linux OK by default?).  Goal is to make the OSs somewhat compatible on the command line.
 
-# Class B (using Linux somewhat well, ~1/2 day)
+## Class B (using command line and/or Linux somewhat well, 1 day)
 * Files, dirs, permissions, filesystems, (same as below) 
 * Shell use (shells, tab completion, paths, programs, environment, etc) [swcarpentry shell-novice](http://swcarpentry.github.io/shell-novice/)
 * Shell scripting (simple automation, perhaps bare minimium to understall Makefiles: e.g. pipes, `;`, tests, ...) (same as above)
 * Makefiles (emphasis on simple automation and reproducibility, not compiling) [first part of swcarpentry make-novice](http://swcarpentry.github.io/make-novice/)
 * Version control (simple git use: checking in, primarily using via gitlab or github and GUIs and archeology) (swcarpentry or coderefinery courses, maybe make a new simple course)
-* ssh, ssh keys, remote access 
+* ssh, ssh keys, remote access
+* Basic security
+* Data management
 * Text editors and IDEs (short basics, but some hints to make it comfortable). (swcarpentry shell-novice section 3)
 
-SW dev track (up until this point, ):
+SW dev track (up until this point, it's not about programming):
+* What is HPC?  (Aalto SCIP standard presentation)
 * Modular code development ([coderefinery lesson](http://coderefinery.org/lessons/))
 * SW testing ([coderefinery lesson](https://coderefinery.github.io/testing/))
 * More git (typical git courses, e.g. coderefinery git and collaboration, branch design)
@@ -38,7 +43,7 @@ Electives:
 Other tracks here: Python track, R track, Matlab track, etc.
 
 
-# Class C (using HPC for research, ~1 day)
+## Class C (using HPC for research, ~1 day)
 This is basically Science-IT summer kickstart.  It will usually be done along with the SW dev track, and SW dev track can be considered somewhat of a prerequisite)
 * Slurm (Aalto course)
 * Modules and software (Aalto course)
@@ -53,8 +58,11 @@ Electives:
 * Documentation (coderefinery lesson)
 
 
-# Class D (advanced HPC use and development, assorted specialized courses)
+## Class D (advanced HPC use and development, assorted specialized courses)
 Consists of only electives.
 * GPU computing (former Aalto course)
 * parallel programming (Aalto courses)
 * Mixed Martial Arts: Interfacing Fortran, C, C++, and Python (coderefinery lesson)
+
+# Places from which we can take open source content
+* CSC training courses
