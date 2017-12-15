@@ -21,18 +21,18 @@ Most lessons come from existing material.
 * Makefiles (emphasis on simple automation and reproducibility, not compiling) [first part of swcarpentry make-novice](http://swcarpentry.github.io/make-novice/)
 * Version control (simple git use: checking in, primarily using via gitlab or github and GUIs and archeology) (swcarpentry or coderefinery courses, maybe make a new simple course)
 * ssh, ssh keys, remote access 
-* Text editors and IDEs (short basics, but some hints to make it comfortable). (part of swcarpentry shell-novice maybe) (swcarpentry shell-novice section 3)
+* Text editors and IDEs (short basics, but some hints to make it comfortable). (swcarpentry shell-novice section 3)
 
 SW dev track (up until this point, ):
-* Modular code development (coderefinery lesson)
-* SW testing (coderefinery lesson)
+* Modular code development ([coderefinery lesson](http://coderefinery.org/lessons/))
+* SW testing ([coderefinery lesson](https://coderefinery.github.io/testing/))
 * More git (typical git courses, e.g. coderefinery git and collaboration, branch design)
 * Profiling (Aalto course)
 * Debugging (Aalto course)
-* Software licensing (coderefinery course)
+* Software licensing ([coderefinery course](http://cicero.xyz/v2/remark/github/coderefinery/software-licensing/master/talk.md/), should be expanded to more than just software)
 
 Electives:
-* Jupyter notebooks (coderefinery course)
+* Jupyter notebooks ([coderefinery course](http://coderefinery.org/lessons/))
 
 Other tracks here: Python track, R track, Matlab track, etc.
 
