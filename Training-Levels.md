@@ -13,6 +13,7 @@ Most lessons come from existing material.
   * Data storage locations and policies.  Basic data management.
   * Remote access, remote data access
   * How to get support, where, etc.
+* OS-specific 1 hour lesson, "how to set up your computer to do the basic work on Windows/Mac (linux OK by default?)
 
 # Class B (using Linux somewhat well, ~1/2 day)
 * Files, dirs, permissions, filesystems, (same as below) 
