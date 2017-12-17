@@ -20,9 +20,9 @@ Most lessons come from existing material from other parties.  We don't try to re
 ## Class B (using command line and/or Linux somewhat well, 1 day)
 * Files, dirs, permissions, filesystems, (same as below) 
 * Shell use (shells, tab completion, paths, programs, environment, etc) [swcarpentry shell-novice](http://swcarpentry.github.io/shell-novice/)
-* Shell scripting (simple automation, perhaps bare minimium to understall Makefiles: e.g. pipes, `;`, tests, ...) (same as above)
+* Shell scripting (simple automation, perhaps bare minimum to understand Makefiles: e.g. pipes, `;`, tests, ...) (same as above)
 * Makefiles (emphasis on simple automation and reproducibility, not compiling) [first part of swcarpentry make-novice](http://swcarpentry.github.io/make-novice/)
-* Version control (simple git use: checking in, primarily using via gitlab or github and GUIs and archeology) (swcarpentry or coderefinery courses, maybe make a new simple course)
+* Version control (simple git use: checking in, primarily using via gitlab or github and GUIs and archeology) (swcarpentry or coderefinery courses, maybe make a new simple course: [git for normal people](Git-for-normal-people))
 * ssh, ssh keys, remote access
 * Basic security
 * Data management
@@ -32,7 +32,7 @@ SW dev track (up until this point, it's not about programming):
 * What is HPC?  (Aalto SCIP standard presentation)
 * Modular code development ([coderefinery lesson](http://coderefinery.org/lessons/))
 * SW testing ([coderefinery lesson](https://coderefinery.github.io/testing/))
-* More git (typical git courses, e.g. coderefinery git and collaboration, branch design)
+* More git (typical git courses, e.g. coderefinery [git and collaboration](https://coderefinery.github.io/git-collaborative/), [branch design](https://coderefinery.github.io/git-branch-design/))
 * Profiling (Aalto course)
 * Debugging (Aalto course)
 * Software licensing ([coderefinery course](http://cicero.xyz/v2/remark/github/coderefinery/software-licensing/master/talk.md/), should be expanded to more than just software)
@@ -55,14 +55,19 @@ This is basically Science-IT summer kickstart.  It will usually be done along wi
 Electives:
 
 * Deep learning software frameworks, special frameworks (Aalto special courses)
-* Documentation (coderefinery lesson)
+* Documentation ((coderefinery lesson)[https://coderefinery.github.io/documentation/])
 
 
 ## Class D (advanced HPC use and development, assorted specialized courses)
 Consists of only electives.
 * GPU computing (former Aalto course)
 * parallel programming (Aalto courses)
-* Mixed Martial Arts: Interfacing Fortran, C, C++, and Python (coderefinery lesson)
+* Mixed Martial Arts: Interfacing Fortran, C, C++, and Python ((coderefinery lesson)[https://coderefinery.github.io/mma/])
+
+
 
 # Places from which we can take open source content
+We prefer to just link directly to (and teach) a good course instead of making local modifications
+* Software Carpentry
+* CodeRefinery
 * CSC training courses
