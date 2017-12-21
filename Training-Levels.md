@@ -18,11 +18,11 @@ Most lessons come from existing material from other parties.  We don't try to re
 * OS-specific 1 hour lesson, "how to set up your computer to do the basic work on Windows/Mac (linux OK by default?).  Goal is to make the OSs somewhat compatible on the command line.
 
 ## Class B (using command line and/or Linux somewhat well, 1 day)
-* Files, dirs, permissions, filesystems, (same as below) 
-* Shell use (shells, tab completion, paths, programs, environment, etc) [swcarpentry shell-novice](http://swcarpentry.github.io/shell-novice/)
-* Shell scripting (simple automation, perhaps bare minimum to understand Makefiles: e.g. pipes, `;`, tests, ...) (same as above)
+* Files, dirs, permissions, filesystems, [swcarpentry shell-novice](http://swcarpentry.github.io/shell-novice/)
+* Shell use (shells, tab completion, paths, programs, environment, etc) (shell-novice)
+* Shell scripting (simple automation, perhaps bare minimum to understand Makefiles: e.g. pipes, `;`, tests, ...) (shell-novice)
 * Makefiles (emphasis on simple automation and reproducibility, not compiling) [first part of swcarpentry make-novice](http://swcarpentry.github.io/make-novice/)
-* Version control (simple git use: checking in, primarily using via gitlab or github and GUIs and archeology) (swcarpentry or coderefinery courses, maybe make a new simple course: [git for normal people](Git-for-normal-people))
+* Version control (simple git use: checking in, primarily using via gitlab or github and GUIs and archeology)(swcarpentry or coderefinery courses, maybe make a new simple course: [git for normal people](Git-for-normal-people))
 * ssh, ssh keys, remote access
 * Basic security
 * Data management
