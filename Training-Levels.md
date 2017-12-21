@@ -29,7 +29,6 @@ Most lessons come from existing material from other parties.  We don't try to re
 * Text editors and IDEs (short basics, but some hints to make it comfortable). (swcarpentry shell-novice section 3)
 
 SW dev track (up until this point, it's not about programming):
-* What is HPC?  (Aalto SCIP standard presentation)
 * Modular code development ([coderefinery lesson](http://coderefinery.org/lessons/))
 * SW testing ([coderefinery lesson](https://coderefinery.github.io/testing/))
 * More git (typical git courses, e.g. coderefinery [git and collaboration](https://coderefinery.github.io/git-collaborative/), [branch design](https://coderefinery.github.io/git-branch-design/))
@@ -45,6 +44,7 @@ Other tracks here: Python track, R track, Matlab track, etc.
 
 ## Class C (using HPC for research, ~1 day)
 This is basically Science-IT summer kickstart.  It will usually be done along with the SW dev track, and SW dev track can be considered somewhat of a prerequisite)
+* What is HPC?  (Aalto SCIP standard presentation)
 * Slurm (Aalto course)
 * Modules and software (Aalto course)
 * Storage (Aalto course)
